@@ -147,6 +147,6 @@ Documentation, schemas, and examples in this repository are under [CC BY-NC-ND 4
 This repository is a **demonstration**. If your plant needs a process audit, drawing recognition integrated with a legacy ERP, or workstations for process engineers and buyers, contact me for **pre-project consulting**.
 
 - Email: [igor@telelyhin.com](mailto:igor@telelyhin.com)
-- LinkedIn: [Igor Telelyukhin](https://www.linkedin.com/in/igor-telelyukhin/)
+- LinkedIn: [Igor Telelyhin](https://www.linkedin.com/in/igor-telelyhin/)
 
 Ljubljana, Slovenia · remote · English / Russian
