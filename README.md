@@ -10,6 +10,14 @@
 
 [Overview](#for-plant-owners-30-seconds) · [Architecture](#for-technical-due-diligence) · [Reference case](docs/case-reference-plant.md) · [Data model](docs/data-model.md) · [Contact](#contact)
 
+## Demonstration case: “120 kettles”
+
+A simulation based on completed projects — a synthetic example, not an order, an implementation or a partnership with Iskra. One conflicting order (120 in the letter, 100 in the attachment) becomes agreed tasks for the shop floor, warehouse and purchasing: **AI extracts. Code calculates. A human approves.**
+
+- **Case on the site (RU / EN / SL):** [telelyhin.com/cases/iskra](https://telelyhin.com/cases/iskra/) · [EN](https://telelyhin.com/en/cases/iskra/) · [SL](https://telelyhin.com/sl/cases/iskra/)
+- **Interactive demo (in Russian):** [telelyhin.com/cases/iskra/demo](https://telelyhin.com/cases/iskra/demo/) — source in this repository: [`cases/order-to-production/demo.html`](cases/order-to-production/demo.html)
+- **Case text (RU):** [`cases/order-to-production/site-case-ru.md`](cases/order-to-production/site-case-ru.md)
+
 This repository is a **public showcase**: architecture intent, data-model sketches, and a reference-plant case with **calculated estimates**. It is not the production system. Production models, algorithms, and integrations are proprietary and available under contract.
 
 ---
